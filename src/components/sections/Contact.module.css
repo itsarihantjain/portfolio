@@ -22,7 +22,7 @@
 
 .snakeLine {
   fill: none;
-  stroke: var(--green);
+  stroke: var(--lime);
   stroke-width: 8;
   /* pathLength=100 makes this "22% of the perimeter lit, 78% dark", whatever the box size */
   stroke-dasharray: 22 78;
@@ -102,7 +102,7 @@
 }
 
 .socialItem:hover {
-  background-color: var(--green);
+  background-color: var(--lime);
   translate: -3px -3px;
   box-shadow: 6px 6px 0 var(--ink);
 }

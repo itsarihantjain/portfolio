@@ -24,9 +24,9 @@
 }
 
 .accent {
-  background-color: var(--green);
+  background-color: var(--main);
 }
 
 .accent:hover {
-  background-color: var(--sky);
+  background-color: var(--lime);
 }

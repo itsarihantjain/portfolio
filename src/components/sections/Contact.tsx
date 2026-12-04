@@ -21,7 +21,7 @@ export default function Contact() {
       <SectionHeading overline="Contact" title="Got something wild in mind?" />
       <AnimatedElement direction="scale">
         <div className={styles.contactSection}>
-          {/* A green "snake" that runs laps around the edge of the box */}
+          {/* A lime "snake" that runs laps around the edge of the box */}
           <svg className={styles.snake} aria-hidden>
             <rect className={styles.snakeLine} width="100%" height="100%" pathLength="100" />
           </svg>

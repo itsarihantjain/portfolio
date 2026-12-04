@@ -27,7 +27,7 @@
 
 /* Flat colour blocks */
 .products .card { background: var(--navy); color: var(--white); }
-.companies .card { background: var(--green); }
+.companies .card { background: var(--orange); }
 
 /* Intro */
 .intro .card {
@@ -36,7 +36,7 @@
 }
 
 .introIcon {
-  color: var(--sky);
+  color: var(--main);
   margin-bottom: 24px;
 }
 
@@ -93,10 +93,10 @@
   margin-bottom: auto;
 }
 
-/* Full-bleed sky-blue card */
+/* Full-bleed cobalt card */
 .gradientCard {
-  background: var(--sky);
-  color: var(--ink);
+  background: var(--main);
+  color: var(--white);
 }
 
 /* "Right now" card */

@@ -19,11 +19,11 @@
   box-shadow: var(--shadow-sm);
 }
 
-/* ---------- Green tile ---------- */
+/* ---------- Cobalt tile ---------- */
 .fill {
   position: absolute;
   inset: -3px;
-  background: var(--green);
+  background: var(--main);
   overflow: hidden;
 }
 

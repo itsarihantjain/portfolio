@@ -7,5 +7,5 @@
   height: 8px;
   z-index: 1100;
   transform-origin: 0% 50%;
-  background: repeating-linear-gradient(-45deg, var(--ink) 0 10px, var(--sky) 10px 20px);
+  background: repeating-linear-gradient(-45deg, var(--ink) 0 10px, var(--lime) 10px 20px);
 }

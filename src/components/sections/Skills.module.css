@@ -20,14 +20,14 @@
 
 .tapeA {
   transform: rotate(-4deg);
-  background: var(--green);
-  color: var(--ink);
+  background: var(--main);
+  color: var(--white);
   z-index: 2;
 }
 
 .tapeB {
   transform: rotate(3.5deg);
-  background: var(--sky);
+  background: var(--lime);
   color: var(--ink);
 }
 
@@ -104,11 +104,11 @@
   height: 48px;
   border: var(--border);
   box-shadow: var(--shadow-sm);
-  color: var(--ink);
-  background: var(--green);
+  color: var(--white);
+  background: var(--main);
 }
 
-.cell:nth-child(3n + 2) .categoryIcon { background: var(--sky); }
+.cell:nth-child(3n + 2) .categoryIcon { background: var(--lime); }
 .cell:nth-child(3n + 3) .categoryIcon { background: var(--navy); color: var(--white); }
 
 .skillsList {

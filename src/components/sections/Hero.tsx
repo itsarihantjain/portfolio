@@ -21,8 +21,8 @@ const roles = [
   "Node.js Builder",
 ];
 
-// Hover colours cycle through flat, loud brutalist colours; none is the shadow blue, so the offset stays visible
-const spectrum = ["#1b2a6b", "#00e5ff", "#7c3aed", "#ff5a1f", "#ffffff"];
+// Hover colours cycle through flat, loud brutalist colours that all pop on cobalt above the black offset
+const spectrum = ["#ff5a1f", "#00e5ff", "#fff4e0", "#c4b5fd", "#a6ff00"];
 
 const stickers = [
   { label: "React", className: "stickerReact" },
@@ -33,7 +33,7 @@ const stickers = [
 
 // The letter the cursor blob rests under until the visitor moves their mouse ("a" in Arihant)
 const HOME_INDEX = 4;
-const TEXT = "#0a0a0a";
+const TEXT = "#ffffff";
 const RETURN_DELAY_MS = 2500;
 
 function Sticker({

@@ -8,14 +8,14 @@
 }
 
 .icon {
-  color: var(--ink);
+  color: var(--white);
   margin: 0 auto 24px;
   width: 64px;
   height: 64px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--green);
+  background-color: var(--main);
   border: var(--border);
   box-shadow: var(--shadow-sm);
   animation: floaty 4s ease-in-out infinite;
@@ -48,5 +48,5 @@
   font-family: var(--font-code);
   padding: 4px 12px;
   background: var(--ink);
-  color: var(--green);
+  color: var(--lime);
 }

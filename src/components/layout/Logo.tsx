@@ -7,7 +7,7 @@ import styles from './Logo.module.css';
 type Phase = 'hang' | 'up';
 
 const HANGING = '#0a0a0a';
-const UPRIGHT = '#0a0a0a'; // black legend on the green tile
+const UPRIGHT = '#ffffff'; // white legend on the cobalt tile
 const HANG_MS = 1800;
 
 // Each letter pivots on the badge's bottom edge: 180deg leaves it dangling
@@ -28,7 +28,7 @@ const letterVariants: Variants = {
   }),
 };
 
-// Fade the green tile in once the letters land
+// Fade the cobalt tile in once the letters land
 const fillVariants: Variants = {
   hang: { opacity: 0, transition: { duration: 0.3 } },
   up: { opacity: 1, transition: { duration: 0.35, delay: 0.75 } },
@@ -71,7 +71,7 @@ export default function Logo({ onClick }: LogoProps) {
       onMouseEnter={replay}
       aria-label="AJ — go to top"
     >
-      {/* Green tile; fades in once the letters land */}
+      {/* Cobalt tile; fades in once the letters land */}
       <motion.span
         className={styles.fill}
         variants={fillVariants}

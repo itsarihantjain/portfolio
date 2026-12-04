@@ -1,4 +1,4 @@
-/* Full-bleed black slab between the green hero and the cream sections */
+/* Full-bleed black slab between the cobalt hero and the cream sections */
 .track {
   position: relative;
   height: 260vh;
@@ -29,7 +29,7 @@
   letter-spacing: 0.06em;
   padding: 6px 14px;
   margin-bottom: 28px;
-  background: var(--green);
+  background: var(--lime);
   color: var(--ink);
   transform: rotate(-2deg);
 }
@@ -48,10 +48,10 @@
 }
 
 .highlight {
-  background: var(--green);
+  background: var(--lime);
   color: var(--ink);
   padding: 0 0.12em;
-  box-shadow: 0.06em 0.06em 0 var(--sky);
+  box-shadow: 0.06em 0.06em 0 var(--main);
 }
 
 @media (max-width: 768px) {

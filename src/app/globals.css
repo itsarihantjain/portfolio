@@ -6,8 +6,7 @@
   --ink: #0a0a0a;
   --paper: #fff4e0;
   --white: #ffffff;
-  --green: #2ec866; /* Shamrock green: bright mid-tone, neither forest-dark nor mint-light */
-  --sky: #5b9bff; /* bright blue that pops against the green */
+  --main: #2f5bff; /* cobalt blue: hero, tiles, tapes */
   --navy: #1b2a6b; /* deep English navy for the big blue blocks */
   --lime: #a6ff00;
   --orange: #ff5a1f;
@@ -16,7 +15,7 @@
   --color-surface: var(--white);
   --color-text: var(--ink);
   --color-text-muted: #3d3d3d;
-  --color-accent: var(--sky);
+  --color-accent: var(--lime);
   --color-on-accent: var(--ink);
   --color-success: var(--lime);
   --color-border: var(--ink);
@@ -123,7 +122,7 @@ ol {
    ============================================ */
 ::selection {
   background-color: var(--ink);
-  color: var(--green);
+  color: var(--lime);
 }
 
 /* ============================================
@@ -147,7 +146,7 @@ ol {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--sky);
+  background: var(--lime);
   border: var(--border);
 }
 
@@ -170,7 +169,7 @@ ol {
 
 /* Highlighter block behind a phrase; clone keeps the box on every wrapped line */
 .marker {
-  background: var(--sky);
+  background: var(--lime);
   color: var(--ink);
   padding: 0 0.16em;
   box-shadow: 4px 4px 0 var(--ink);

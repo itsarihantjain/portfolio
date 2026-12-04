@@ -14,8 +14,8 @@
   padding: 6px 14px;
   margin-bottom: 24px;
   background: var(--ink);
-  color: var(--green);
-  box-shadow: 4px 4px 0 var(--sky);
+  color: var(--lime);
+  box-shadow: 4px 4px 0 var(--main);
   transform: rotate(-2deg);
 }
 
@@ -57,7 +57,7 @@
   max-width: 680px;
   margin: 28px 0 0;
   padding-left: 18px;
-  border-left: 6px solid var(--sky);
+  border-left: 6px solid var(--main);
   line-height: 1.4;
 }
 

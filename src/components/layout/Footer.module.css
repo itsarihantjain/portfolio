@@ -27,9 +27,9 @@
 }
 
 .socialLink:hover {
-  color: var(--ink);
-  background-color: var(--green);
-  border-color: var(--green);
+  color: var(--white);
+  background-color: var(--main);
+  border-color: var(--main);
   translate: 0 -4px;
 }
 
@@ -44,5 +44,5 @@
 .builtWith {
   font-family: var(--font-code);
   font-size: 14px;
-  color: var(--green);
+  color: var(--lime);
 }
